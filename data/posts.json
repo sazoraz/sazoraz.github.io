@@ -2,6 +2,16 @@
  "posts": [
   {
    "cat": "compose",
+   "title": "معرفی سینت سایزر Wiggle و بررسی ویژگی‌های آن",
+   "desc": "سینت سایزر Wiggle محصول جدید کمپانی 2ndsense با قابلیت‌های پیشرفته طراحی صدا، اسیلاتورهای متنوع و امکانات جذاب تولید موسیقی است.",
+   "img": "/assets/img/wiggle-synthesizer-review/1.webp",
+   "tag": "سینت سایزر",
+   "meta": "3 دقیقه مطالعه",
+   "href": "/compose/wiggle-synthesizer-review/",
+   "date": "2016-05-21"
+  },
+  {
+   "cat": "compose",
    "title": "راهنمای جامع آشنایی با بخش ها و ساختار یک آهنگ",
    "desc": "با بخش ها و ساختار یک آهنگ شامل اینترو، ورس، کورس، بریج و سایر بخش های کلیدی در آهنگسازی و تنظیم آشنا شوید.",
    "img": "/assets/img/structure-of-a-song-sections/1.webp",
