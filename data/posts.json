@@ -2,6 +2,16 @@
  "posts": [
   {
    "cat": "compose",
+   "title": "معرفی پکیج Arturia V Collection 5 با ۱۷ سینت کلاسیک",
+   "desc": "پکیج Arturia V Collection 5 با ۱۷ سینت و کلاسیک کیبورد فوق‌العاده، ۵۰۰۰ پریست حرفه‌ای و پشتیبانی از انواع فرمت‌ها در دسترس قرار گرفت.",
+   "img": "/assets/img/arturia-v-collection-5-release/1.webp",
+   "tag": "آپدیت سینت سایزر",
+   "meta": "2 دقیقه مطالعه",
+   "href": "/compose/arturia-v-collection-5-release/",
+   "date": "2016-05-22"
+  },
+  {
+   "cat": "compose",
    "title": "معرفی سینت سایزر Wiggle و بررسی ویژگی‌های آن",
    "desc": "سینت سایزر Wiggle محصول جدید کمپانی 2ndsense با قابلیت‌های پیشرفته طراحی صدا، اسیلاتورهای متنوع و امکانات جذاب تولید موسیقی است.",
    "img": "/assets/img/wiggle-synthesizer-review/1.webp",
