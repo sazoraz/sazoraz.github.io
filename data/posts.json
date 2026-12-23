@@ -2,6 +2,16 @@
  "posts": [
   {
    "cat": "compose",
+   "title": "معرفی سینت سایزر Arturia Pigments غول جدید بازار",
+   "desc": "سینت سایزر Arturia Pigments یک ابزار هایبرید قدرتمند با قابلیت های پیشرفته Wavetable و مادولاسیون خلاقانه است که رقیب جدی Serum محسوب می شود.",
+   "img": "https://damon-armani.ir/wp-content/uploads/2018/12/Arturia-Pigments.jpg",
+   "tag": "سینت‌سایزر",
+   "meta": "2 دقیقه مطالعه",
+   "href": "/compose/arturia-pigments-synthesizer-review/",
+   "date": "2018-12-28"
+  },
+  {
+   "cat": "compose",
    "title": "بازگشت نرم‌افزار سونار؛ بررسی نسخه رایگان Cakewalk",
    "desc": "نرم‌افزار سونار پس از توقف توسعه توسط گیبسون، با تغییر مالکیت به باندلب به صورت کاملاً رایگان بازگشت. بررسی جزئیات این اتفاق را بخوانید.",
    "img": "https://damon-armani.ir/wp-content/uploads/2018/04/cakewalk-bandlab.jpg",
